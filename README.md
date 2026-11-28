@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [videojs/video.js#9792](https://github.com/videojs/video.js/pull/9792): fix: prevent hidden controls from receiving the revealing tap
 - [vyncint/termlens#796](https://github.com/vyncint/termlens/pull/796): fix(emu): list a `<`-marked CSI with the marker before its parameters
 - [cdklabs/cdk-from-cfn#1376](https://github.com/cdklabs/cdk-from-cfn/pull/1376): feat: add --name CLI option and deprecate --stack-name
 - [RizgarOzan/turkish-rag-eval#34](https://github.com/RizgarOzan/turkish-rag-eval/pull/34): Review computer-science draft questions 001–010
@@ -44,8 +45,8 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 ### Active development / Geliştiriliyor
 
-- [ajanmuhendis](https://github.com/KemalG-u/ajanmuhendis): FastAPI + SQLite backend and dashboard JS slice of a Turkish AI-learning site (progress, XP, quiz), a base for a future agent-engineering studio. _Last activity: 2026-11-25._
-- [content-package-studio](https://github.com/KemalG-u/content-package-studio): Local single-user workbench that turns frozen sources into reviewed X post drafts and verifiable ZIP packages, with revisions, approvals and no publishing path. _Last activity: 2026-11-25._
+- [content-package-studio](https://github.com/KemalG-u/content-package-studio): Local single-user workbench that turns frozen sources into reviewed X post drafts and verifiable ZIP packages, with revisions, approvals and no publishing path. _Last activity: 2026-11-28._
+- [ajanmuhendis](https://github.com/KemalG-u/ajanmuhendis): FastAPI + SQLite backend and dashboard JS slice of a Turkish AI-learning site (progress, XP, quiz), a base for a future agent-engineering studio. _Last activity: 2026-11-26._
 - [muhendisal](https://github.com/KemalG-u/muhendisal): Free Turkish-language course for becoming an AI engineer with the Anthropic API: 78 pages (MkDocs Material), four reference projects, optional FastAPI progress backend. _Last activity: 2026-11-25._
 - [llm-balance-monitor](https://github.com/KemalG-u/llm-balance-monitor): Daily balance check for DeepSeek, Moonshot and OpenRouter API credit, with JSON history and threshold warnings. _Last activity: 2026-11-25._
 - [preinstall-gate](https://github.com/KemalG-u/preinstall-gate): Local app to inspect an AI tool, skill or MCP server before installing it: source analysis, gated trial runs, plus reusable model-gateway and project-memory modules. _Last activity: 2026-11-25._
