@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
 - [videojs/video.js#9792](https://github.com/videojs/video.js/pull/9792): fix: prevent hidden controls from receiving the revealing tap
 - [vyncint/termlens#796](https://github.com/vyncint/termlens/pull/796): fix(emu): list a `<`-marked CSI with the marker before its parameters
 - [cdklabs/cdk-from-cfn#1376](https://github.com/cdklabs/cdk-from-cfn/pull/1376): feat: add --name CLI option and deprecate --stack-name
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [cdklabs/cdk-from-cfn#1367](https://github.com/cdklabs/cdk-from-cfn/pull/1367): fix: avoid empty Python guards for conditional resources
 - [vyncint/termlens#793](https://github.com/vyncint/termlens/pull/793): fix(cli): detect JSON screens after leading whitespace
 - [pymeasure/pymeasure#1595](https://github.com/pymeasure/pymeasure/pull/1595): Clarify how to clone your PyMeasure fork
-- [Automattic/harper#4991](https://github.com/Automattic/harper/pull/4991): fix(git-commit): skip conventional commit prefixes when linting
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
@@ -48,8 +48,8 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [ajanmuhendis](https://github.com/KemalG-u/ajanmuhendis): FastAPI + SQLite backend and dashboard JS slice of a Turkish AI-learning site (progress, XP, quiz), a base for a future agent-engineering studio. _Last activity: 2026-12-01._
 - [content-package-studio](https://github.com/KemalG-u/content-package-studio): Local single-user workbench that turns frozen sources into reviewed X post drafts and verifiable ZIP packages, with revisions, approvals and no publishing path. _Last activity: 2026-12-01._
 - [muhendisal](https://github.com/KemalG-u/muhendisal): Free Turkish-language course for becoming an AI engineer with the Anthropic API: 78 pages (MkDocs Material), four reference projects, optional FastAPI progress backend. _Last activity: 2026-12-01._
+- [preinstall-gate](https://github.com/KemalG-u/preinstall-gate): Local app to inspect an AI tool, skill or MCP server before installing it: source analysis, gated trial runs, plus reusable model-gateway and project-memory modules. _Last activity: 2026-12-01._
 - [llm-balance-monitor](https://github.com/KemalG-u/llm-balance-monitor): Daily balance check for DeepSeek, Moonshot and OpenRouter API credit, with JSON history and threshold warnings. _Last activity: 2026-11-30._
-- [preinstall-gate](https://github.com/KemalG-u/preinstall-gate): Local app to inspect an AI tool, skill or MCP server before installing it: source analysis, gated trial runs, plus reusable model-gateway and project-memory modules. _Last activity: 2026-11-29._
 - [jev-demo](https://github.com/KemalG-u/jev-demo): Next.js demo UI of a decision lab (routing, risk, priority) with fixed example rules; no model runs. Independent, not affiliated with Jev. _Last activity: 2026-12-01._
 
 And 7 smaller experiments in [the full repository list](https://github.com/KemalG-u?tab=repositories).
