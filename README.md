@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [holoviz/lumen#2462](https://github.com/holoviz/lumen/pull/2462): Treat Groq's text-only image error as an image rejection
 - [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
 - [videojs/video.js#9792](https://github.com/videojs/video.js/pull/9792): fix: prevent hidden controls from receiving the revealing tap
 - [vyncint/termlens#796](https://github.com/vyncint/termlens/pull/796): fix(emu): list a `<`-marked CSI with the marker before its parameters
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [RizgarOzan/turkish-rag-eval#34](https://github.com/RizgarOzan/turkish-rag-eval/pull/34): Review computer-science draft questions 001–010
 - [cdklabs/cdk-from-cfn#1367](https://github.com/cdklabs/cdk-from-cfn/pull/1367): fix: avoid empty Python guards for conditional resources
 - [vyncint/termlens#793](https://github.com/vyncint/termlens/pull/793): fix(cli): detect JSON screens after leading whitespace
-- [pymeasure/pymeasure#1595](https://github.com/pymeasure/pymeasure/pull/1595): Clarify how to clone your PyMeasure fork
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
