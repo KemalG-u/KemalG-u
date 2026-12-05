@@ -66,3 +66,6 @@ I'm based in Turkey and also work on Turkish language tools at KarıncaAI.
 
 I build with Claude Code and Codex: I set the rules and make the calls, the agents write the code,
 and every change is tested before it goes out. Projects that carry an AI-USE file say exactly who did what.
+
+
+`{ }` **KarıncaAI** — [YouTube](https://www.youtube.com/@KarincaAITR) · [X](https://x.com/KarincaAI) · GitHub *(same ant, three faces)*
