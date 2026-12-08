@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [brekkylab/backlot#1779](https://github.com/brekkylab/backlot/pull/1779): github: the repository, its issue and tag listings and a contents file carry an etag an...
 - [holoviz/lumen#2462](https://github.com/holoviz/lumen/pull/2462): Treat Groq's text-only image error as an image rejection
 - [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
 - [videojs/video.js#9792](https://github.com/videojs/video.js/pull/9792): fix: prevent hidden controls from receiving the revealing tap
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [cdklabs/cdk-from-cfn#1376](https://github.com/cdklabs/cdk-from-cfn/pull/1376): feat: add --name CLI option and deprecate --stack-name
 - [RizgarOzan/turkish-rag-eval#34](https://github.com/RizgarOzan/turkish-rag-eval/pull/34): Review computer-science draft questions 001–010
 - [cdklabs/cdk-from-cfn#1367](https://github.com/cdklabs/cdk-from-cfn/pull/1367): fix: avoid empty Python guards for conditional resources
-- [vyncint/termlens#793](https://github.com/vyncint/termlens/pull/793): fix(cli): detect JSON screens after leading whitespace
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
@@ -36,9 +36,9 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 ### Featured / Öne çıkanlar
 
-- [oss-ai-policy-check](https://github.com/KemalG-u/oss-ai-policy-check): Find a GitHub repository's AI contribution policy, with every line linked at a pinned commit. _Last activity: 2026-12-06._
+- [look-before-you-code](https://github.com/KemalG-u/look-before-you-code): A skill and PreToolUse gate that makes AI coding agents (Claude Code, Codex) look for existing solutions before writing new code. _Last activity: 2026-12-08._
+- [oss-ai-policy-check](https://github.com/KemalG-u/oss-ai-policy-check): Find a GitHub repository's AI contribution policy, with every line linked at a pinned commit. _Last activity: 2026-12-08._
 - [soz-agent-capsule](https://github.com/KemalG-u/soz-agent-capsule): Windows capsule and local server that runs a coding agent, verifies "done" with approved checks (evidence gate) and a rule-based guard. _Last activity: 2026-12-01._
-- [look-before-you-code](https://github.com/KemalG-u/look-before-you-code): A skill and PreToolUse gate that makes AI coding agents (Claude Code, Codex) look for existing solutions before writing new code. _Last activity: 2026-11-25._
 - [signed-agent-mailbox](https://github.com/KemalG-u/signed-agent-mailbox): Durable, optionally HMAC-signed message box between Claude Code and Codex sessions. Python stdlib only. _Last activity: 2026-11-25._
 - [subagent-tiers](https://github.com/KemalG-u/subagent-tiers): Reusable Claude Code agent definitions with a guide for matching work to evidence, risk and review needs. _Last activity: 2026-11-25._
 - [prove-it-review](https://github.com/KemalG-u/prove-it-review): Agent skill and reviewer subagent that make coding agents prove a delivery with fresh evidence before calling it done. _Last activity: 2026-11-24._
