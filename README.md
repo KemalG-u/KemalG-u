@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [silverbulletmd/silverbullet#2350](https://github.com/silverbulletmd/silverbullet/pull/2350): Ignore a stale REBASE_HEAD when detecting an in-progress rebase
 - [brekkylab/backlot#1779](https://github.com/brekkylab/backlot/pull/1779): github: the repository, its issue and tag listings and a contents file carry an etag an...
 - [holoviz/lumen#2462](https://github.com/holoviz/lumen/pull/2462): Treat Groq's text-only image error as an image rejection
 - [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [vyncint/termlens#796](https://github.com/vyncint/termlens/pull/796): fix(emu): list a `<`-marked CSI with the marker before its parameters
 - [cdklabs/cdk-from-cfn#1376](https://github.com/cdklabs/cdk-from-cfn/pull/1376): feat: add --name CLI option and deprecate --stack-name
 - [RizgarOzan/turkish-rag-eval#34](https://github.com/RizgarOzan/turkish-rag-eval/pull/34): Review computer-science draft questions 001–010
-- [cdklabs/cdk-from-cfn#1367](https://github.com/cdklabs/cdk-from-cfn/pull/1367): fix: avoid empty Python guards for conditional resources
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
