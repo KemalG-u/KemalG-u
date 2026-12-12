@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [xdslproject/xdsl#6935](https://github.com/xdslproject/xdsl/pull/6935): core: share the Operation.__post_init__ override between implicit builder threads
 - [pyvisa/pyvisa#1005](https://github.com/pyvisa/pyvisa/pull/1005): Clarify the help of the shell write, read and query commands
 - [silverbulletmd/silverbullet#2350](https://github.com/silverbulletmd/silverbullet/pull/2350): Ignore a stale REBASE_HEAD when detecting an in-progress rebase
 - [brekkylab/backlot#1779](https://github.com/brekkylab/backlot/pull/1779): github: the repository, its issue and tag listings and a contents file carry an etag an...
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
 - [videojs/video.js#9792](https://github.com/videojs/video.js/pull/9792): fix: prevent hidden controls from receiving the revealing tap
 - [vyncint/termlens#796](https://github.com/vyncint/termlens/pull/796): fix(emu): list a `<`-marked CSI with the marker before its parameters
-- [cdklabs/cdk-from-cfn#1376](https://github.com/cdklabs/cdk-from-cfn/pull/1376): feat: add --name CLI option and deprecate --stack-name
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
