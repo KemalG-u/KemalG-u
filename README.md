@@ -21,6 +21,7 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [mannietech15/system-design-mastery#236](https://github.com/mannietech15/system-design-mastery/pull/236): Ch 12: copy boundaries, validate shard_count, and treat low > high as an empty range
 - [missionpinball/mpf#2148](https://github.com/missionpinball/mpf/pull/2148): Make multiball_locks balls_to_replace a template_int
 - [cdklabs/cdk-from-cfn#1426](https://github.com/cdklabs/cdk-from-cfn/pull/1426): fix(go): qualify nested property struct names with their package
 - [xdslproject/xdsl#6935](https://github.com/xdslproject/xdsl/pull/6935): core: share the Operation.__post_init__ override between implicit builder threads
@@ -28,7 +29,6 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 - [silverbulletmd/silverbullet#2350](https://github.com/silverbulletmd/silverbullet/pull/2350): Ignore a stale REBASE_HEAD when detecting an in-progress rebase
 - [brekkylab/backlot#1779](https://github.com/brekkylab/backlot/pull/1779): github: the repository, its issue and tag listings and a contents file carry an etag an...
 - [holoviz/lumen#2462](https://github.com/holoviz/lumen/pull/2462): Treat Groq's text-only image error as an image rejection
-- [vyncint/termlens#884](https://github.com/vyncint/termlens/pull/884): fix(search): report an empty regex match at a row's end one past its last cell
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
