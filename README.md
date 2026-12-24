@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [vprusso/toqito#2259](https://github.com/vprusso/toqito/pull/2259): fix(state_props): correct symmetric extension checks
+- [vprusso/toqito#2225](https://github.com/vprusso/toqito/pull/2225): fix(state_opt): keep level 1 quantum Bell bound below the no-signaling value
 - [xdslproject/xdsl#6996](https://github.com/xdslproject/xdsl/pull/6996): interpreters: (linalg) run pooling_nchw_max, conv_2d_nchw_fchw and fill through the str...
 - [vyncint/termlens#971](https://github.com/vyncint/termlens/pull/971): fix(screen): keep one blank history row in full_text
 - [mannietech15/system-design-mastery#236](https://github.com/mannietech15/system-design-mastery/pull/236): Ch 12: copy boundaries, validate shard_count, and treat low > high as an empty range
 - [missionpinball/mpf#2148](https://github.com/missionpinball/mpf/pull/2148): Make multiball_locks balls_to_replace a template_int
 - [cdklabs/cdk-from-cfn#1426](https://github.com/cdklabs/cdk-from-cfn/pull/1426): fix(go): qualify nested property struct names with their package
 - [xdslproject/xdsl#6935](https://github.com/xdslproject/xdsl/pull/6935): core: share the Operation.__post_init__ override between implicit builder threads
-- [pyvisa/pyvisa#1005](https://github.com/pyvisa/pyvisa/pull/1005): Clarify the help of the shell write, read and query commands
-- [silverbulletmd/silverbullet#2350](https://github.com/silverbulletmd/silverbullet/pull/2350): Ignore a stale REBASE_HEAD when detecting an in-progress rebase
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
