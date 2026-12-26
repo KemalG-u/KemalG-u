@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [skillshield-hq/skillshield#367](https://github.com/skillshield-hq/skillshield/pull/367): feat(rules): add SG-036 for instructions that change how other tools run
+- [NVIDIA/cudaq-pulse#1382](https://github.com/NVIDIA/cudaq-pulse/pull/1382): Name the pulse value when a kernel indexes one
+- [GoogleCloudPlatform/gce-rescue#309](https://github.com/GoogleCloudPlatform/gce-rescue/pull/309): fix(diagnose, repair): report every failed fstab entry and the newest match of a rule
+- [GoogleCloudPlatform/gce-rescue#308](https://github.com/GoogleCloudPlatform/gce-rescue/pull/308): fix(diagnose): do not count a repeated kernel log as a reboot
 - [vyncint/termlens#1050](https://github.com/vyncint/termlens/pull/1050): fix(wait): ask a wait_frame predicate once about each frame
 - [NVIDIA/cudaq-pulse#1339](https://github.com/NVIDIA/cudaq-pulse/pull/1339): Test that the Write a Pulse Kernel guide runs
 - [NVIDIA/cudaq-pulse#1338](https://github.com/NVIDIA/cudaq-pulse/pull/1338): Name the custom() envelope and time when it raises
 - [NVIDIA/cudaq-pulse#1336](https://github.com/NVIDIA/cudaq-pulse/pull/1336): Test that the Operations and Waveforms guide runs
-- [vprusso/toqito#2259](https://github.com/vprusso/toqito/pull/2259): fix(state_props): correct symmetric extension checks
-- [vprusso/toqito#2225](https://github.com/vprusso/toqito/pull/2225): fix(state_opt): keep level 1 quantum Bell bound below the no-signaling value
-- [xdslproject/xdsl#6996](https://github.com/xdslproject/xdsl/pull/6996): interpreters: (linalg) run pooling_nchw_max, conv_2d_nchw_fchw and fill through the str...
-- [vyncint/termlens#971](https://github.com/vyncint/termlens/pull/971): fix(screen): keep one blank history row in full_text
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
