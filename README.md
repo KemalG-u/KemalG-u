@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
+- [bosh/mpf#3](https://github.com/bosh/mpf/pull/3): Fix machine-wide default_hold_power crash and add tests
+- [GoogleCloudPlatform/gce-rescue#362](https://github.com/GoogleCloudPlatform/gce-rescue/pull/362): fix(repair): report a failed disk expansion as a failure
+- [GoogleCloudPlatform/gce-rescue#361](https://github.com/GoogleCloudPlatform/gce-rescue/pull/361): fix(repair): report a failed GRUB reinstall as a failure
+- [GoogleCloudPlatform/gce-rescue#360](https://github.com/GoogleCloudPlatform/gce-rescue/pull/360): fix(repair): point to restore when a restore was interrupted
+- [ClickHouse/loom#8748](https://github.com/ClickHouse/loom/pull/8748): A code span or comment over several lines of a paragraph hides the links in it
 - [stencil-hq/tern#1356](https://github.com/stencil-hq/tern/pull/1356): fix(carly): drop lone dot placeholders from a reply
 - [GoogleCloudPlatform/gce-rescue#353](https://github.com/GoogleCloudPlatform/gce-rescue/pull/353): fix(cli): crashes and wrong commands in messages
 - [GoogleCloudPlatform/gce-rescue#352](https://github.com/GoogleCloudPlatform/gce-rescue/pull/352): fix(rescue): do not block custom images from the VM's own project
-- [GoogleCloudPlatform/gce-rescue#351](https://github.com/GoogleCloudPlatform/gce-rescue/pull/351): fix(restore): warn before Local SSD data is discarded
-- [GoogleCloudPlatform/gce-rescue#350](https://github.com/GoogleCloudPlatform/gce-rescue/pull/350): fix(restore): keep the user's metadata on restore and rollback
-- [skillshield-hq/skillshield#367](https://github.com/skillshield-hq/skillshield/pull/367): feat(rules): add SG-036 for instructions that change how other tools run
-- [NVIDIA/cudaq-pulse#1382](https://github.com/NVIDIA/cudaq-pulse/pull/1382): Name the pulse value when a kernel indexes one
-- [GoogleCloudPlatform/gce-rescue#309](https://github.com/GoogleCloudPlatform/gce-rescue/pull/309): fix(diagnose, repair): report every failed fstab entry and the newest match of a rule
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
@@ -36,8 +36,8 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 ### Featured / Öne çıkanlar
 
+- [oss-ai-policy-check](https://github.com/KemalG-u/oss-ai-policy-check): Find a GitHub repository's AI contribution policy, with every line linked at a pinned commit. _Last activity: 2026-12-28._
 - [look-before-you-code](https://github.com/KemalG-u/look-before-you-code): A skill and PreToolUse gate that makes AI coding agents (Claude Code, Codex) look for existing solutions before writing new code. _Last activity: 2026-12-27._
-- [oss-ai-policy-check](https://github.com/KemalG-u/oss-ai-policy-check): Find a GitHub repository's AI contribution policy, with every line linked at a pinned commit. _Last activity: 2026-12-27._
 - [soz-agent-capsule](https://github.com/KemalG-u/soz-agent-capsule): Windows capsule and local server that runs a coding agent, verifies "done" with approved checks (evidence gate) and a rule-based guard. _Last activity: 2026-12-01._
 - [signed-agent-mailbox](https://github.com/KemalG-u/signed-agent-mailbox): Durable, optionally HMAC-signed message box between Claude Code and Codex sessions. Python stdlib only. _Last activity: 2026-11-25._
 - [subagent-tiers](https://github.com/KemalG-u/subagent-tiers): Reusable Claude Code agent definitions with a guide for matching work to evidence, risk and review needs. _Last activity: 2026-11-25._
