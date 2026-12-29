@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
-- [bosh/mpf#3](https://github.com/bosh/mpf/pull/3): Fix machine-wide default_hold_power crash and add tests
-- [GoogleCloudPlatform/gce-rescue#362](https://github.com/GoogleCloudPlatform/gce-rescue/pull/362): fix(repair): report a failed disk expansion as a failure
-- [GoogleCloudPlatform/gce-rescue#361](https://github.com/GoogleCloudPlatform/gce-rescue/pull/361): fix(repair): report a failed GRUB reinstall as a failure
-- [GoogleCloudPlatform/gce-rescue#360](https://github.com/GoogleCloudPlatform/gce-rescue/pull/360): fix(repair): point to restore when a restore was interrupted
-- [ClickHouse/loom#8748](https://github.com/ClickHouse/loom/pull/8748): A code span or comment over several lines of a paragraph hides the links in it
-- [stencil-hq/tern#1356](https://github.com/stencil-hq/tern/pull/1356): fix(carly): drop lone dot placeholders from a reply
-- [GoogleCloudPlatform/gce-rescue#353](https://github.com/GoogleCloudPlatform/gce-rescue/pull/353): fix(cli): crashes and wrong commands in messages
-- [GoogleCloudPlatform/gce-rescue#352](https://github.com/GoogleCloudPlatform/gce-rescue/pull/352): fix(rescue): do not block custom images from the VM's own project
+- [xdslproject/xdsl#7074](https://github.com/xdslproject/xdsl/pull/7074): transformations: add convert-func-to-llvm pass
+- [rhaiscript/rhai#1304](https://github.com/rhaiscript/rhai/pull/1304): Remove unsafe `ArgBackup` from function calls
+- [opencart/opencart#16079](https://github.com/opencart/opencart/pull/16079): 4.1.x.x Accept cart and checkout requests only from the store
+- [opencart/opencart#16078](https://github.com/opencart/opencart/pull/16078): 4.2.x.x Accept cart and checkout requests only from the store
+- [grafana/viz-contract#232](https://github.com/grafana/viz-contract/pull/232): chore: check the panels of the alternatives in one place
+- [grafana/viz-contract#231](https://github.com/grafana/viz-contract/pull/231): test: remove the node_modules link from the test of generate.mjs
+- [grafana/viz-contract#230](https://github.com/grafana/viz-contract/pull/230): fix: reject a tool error in result.json that has the keys of a result
+- [grafana/viz-contract#228](https://github.com/grafana/viz-contract/pull/228): fix: run generate.mjs and version.mjs through a symbolic link
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
