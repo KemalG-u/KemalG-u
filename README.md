@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
-- [xdslproject/xdsl#7074](https://github.com/xdslproject/xdsl/pull/7074): transformations: add convert-func-to-llvm pass
-- [rhaiscript/rhai#1304](https://github.com/rhaiscript/rhai/pull/1304): Remove unsafe `ArgBackup` from function calls
-- [opencart/opencart#16079](https://github.com/opencart/opencart/pull/16079): 4.1.x.x Accept cart and checkout requests only from the store
-- [opencart/opencart#16078](https://github.com/opencart/opencart/pull/16078): 4.2.x.x Accept cart and checkout requests only from the store
-- [grafana/viz-contract#232](https://github.com/grafana/viz-contract/pull/232): chore: check the panels of the alternatives in one place
-- [grafana/viz-contract#231](https://github.com/grafana/viz-contract/pull/231): test: remove the node_modules link from the test of generate.mjs
-- [grafana/viz-contract#230](https://github.com/grafana/viz-contract/pull/230): fix: reject a tool error in result.json that has the keys of a result
-- [grafana/viz-contract#228](https://github.com/grafana/viz-contract/pull/228): fix: run generate.mjs and version.mjs through a symbolic link
+- [xdslproject/xdsl#7103](https://github.com/xdslproject/xdsl/pull/7103): dialects: (llvm) make llvm.func IsolatedFromAbove
+- [xdslproject/xdsl#7093](https://github.com/xdslproject/xdsl/pull/7093): transformations: (convert-func-to-llvm) support multiple results
+- [xdslproject/xdsl#7081](https://github.com/xdslproject/xdsl/pull/7081): backend: (llvm) keep the linkage of functions
+- [xdslproject/xdsl#7077](https://github.com/xdslproject/xdsl/pull/7077): dialects: (llvm) add llvm.mlir.poison
+- [mozilla/ai-dev#8213](https://github.com/mozilla/ai-dev/pull/8213): Test that the Hackbot UI keeps the name from Google at sign-in
+- [mozilla/ai-dev#8212](https://github.com/mozilla/ai-dev/pull/8212): Show run inputs as labeled fields in the Hackbot UI
+- [mozilla/ai-dev#8211](https://github.com/mozilla/ai-dev/pull/8211): Stop Review Helper from giving a verdict in the general comment
+- [grafana/grafana-pathfinder-app#2835](https://github.com/grafana/grafana-pathfinder-app/pull/2835): feat(i18n): pass guide translations through the package proxy
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
