@@ -21,14 +21,14 @@ that lets Claude Code and Codex sessions hand work to each other and wake each o
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
-- [xdslproject/xdsl#7103](https://github.com/xdslproject/xdsl/pull/7103): dialects: (llvm) make llvm.func IsolatedFromAbove
-- [xdslproject/xdsl#7093](https://github.com/xdslproject/xdsl/pull/7093): transformations: (convert-func-to-llvm) support multiple results
-- [xdslproject/xdsl#7081](https://github.com/xdslproject/xdsl/pull/7081): backend: (llvm) keep the linkage of functions
-- [xdslproject/xdsl#7077](https://github.com/xdslproject/xdsl/pull/7077): dialects: (llvm) add llvm.mlir.poison
-- [mozilla/ai-dev#8213](https://github.com/mozilla/ai-dev/pull/8213): Test that the Hackbot UI keeps the name from Google at sign-in
-- [mozilla/ai-dev#8212](https://github.com/mozilla/ai-dev/pull/8212): Show run inputs as labeled fields in the Hackbot UI
-- [mozilla/ai-dev#8211](https://github.com/mozilla/ai-dev/pull/8211): Stop Review Helper from giving a verdict in the general comment
-- [grafana/grafana-pathfinder-app#2835](https://github.com/grafana/grafana-pathfinder-app/pull/2835): feat(i18n): pass guide translations through the package proxy
+- [xdslproject/xdsl#7096](https://github.com/xdslproject/xdsl/pull/7096): testing: (llvm) compare with mlir-translate from the original test file
+- [stencil-hq/tern#1452](https://github.com/stencil-hq/tern/pull/1452): fix(git): kept image diffs from following a symlink out of the repository
+- [grafana/grafana-pathfinder-app#2855](https://github.com/grafana/grafana-pathfinder-app/pull/2855): feat(floating-panel): hide pop out on small viewports
+- [grafana/grafana-pathfinder-app#2851](https://github.com/grafana/grafana-pathfinder-app/pull/2851): fix(cli): warn about checkout packages that have no usable ID
+- [grafana/grafana-pathfinder-app#2850](https://github.com/grafana/grafana-pathfinder-app/pull/2850): feat(cli): tell agents to update every translation in the same change
+- [grafana/grafana-pathfinder-app#2849](https://github.com/grafana/grafana-pathfinder-app/pull/2849): fix(backend): keep the package index when one entry is malformed
+- [grafana/grafana-pathfinder-app#2848](https://github.com/grafana/grafana-pathfinder-app/pull/2848): feat(cli): check snippet references in the authoring commands
+- [grafana/grafana-pathfinder-app#2847](https://github.com/grafana/grafana-pathfinder-app/pull/2847): docs: match three developer docs to the current code
 <!-- profil:birlesen:bitir -->
 
 <!-- projeler:basla -->
