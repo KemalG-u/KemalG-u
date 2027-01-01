@@ -1,23 +1,51 @@
 # Kemal
 
-I build small tools that help AI coding agents work together,
-and I send fixes to the open-source tools I use every day.
+I fix bugs and add features in open source projects: AI tooling, data, cloud operations, developer tools and language runtimes. I also build small tools that help AI coding agents work together. I lead this work and check it myself, with AI coding agents working alongside me.
+
+Between 2 December 2026 and 1 January 2027, 106 of my pull requests were merged into 29 repositories owned by others.
+
+## Selected merged work
+
+### AI and quantum
+
+- **[docker/model-runner#1146](https://github.com/docker/model-runner/pull/1146)** (31 Dec 2026)
+  In the Ollama-compatible API, an empty prompt means "load the model". Without `keep_alive`, Model Runner unloaded it instead. It now loads the model, or keeps it loaded.
+- **[NVIDIA/cudaq-pulse#1621](https://github.com/NVIDIA/cudaq-pulse/pull/1621)** (31 Dec 2026)
+  Registers simulated by trajectories could not take measurements. Programs can now measure at the end or midway, and branch on the result.
+
+### Data and observability
+
+- **[duckdb/duckdb-node-neo#633](https://github.com/duckdb/duckdb-node-neo/pull/633)** (31 Dec 2026)
+  Text produced from a geometry value did not convert back to the same value. `geometryValue(string)` now decodes `\xNN` escapes the way DuckDB does.
+- **[grafana/grafana-pathfinder-app#2849](https://github.com/grafana/grafana-pathfinder-app/pull/2849)** (31 Dec 2026)
+  One field of the wrong type could make the whole package index unavailable for up to 6 hours. Now only that field or entry is affected.
+
+### Cloud and infrastructure
+
+- **[GoogleCloudPlatform/gce-rescue#350](https://github.com/GoogleCloudPlatform/gce-rescue/pull/350)** (27 Dec 2026)
+  Restoring a VM could delete a startup script the rescue had not changed, and a rollback could delete metadata the user had added since. Restore now removes the script key that matches the rescued OS, and rollback undoes only what the step changed.
+- **[aws/cdk-blocks#2202](https://github.com/aws/cdk-blocks/pull/2202)** (31 Dec 2026)
+  The local file server ignored conditional and range requests, so an upload that S3 would refuse could overwrite a file. It now handles `ETag`, `If-Match`, `If-None-Match` and `Range`.
+
+### Web apps and knowledge tools
+
+- **[mozilla/ai-dev#8212](https://github.com/mozilla/ai-dev/pull/8212)** (30 Dec 2026)
+  A run page showed its inputs as one line of raw JSON. It now shows each value that was set as a labeled field.
+- **[ClickHouse/loom#8748](https://github.com/ClickHouse/loom/pull/8748)** (28 Dec 2026)
+  The document check reported broken links for text inside code or comments spanning several lines. It now reads the paragraph as a whole.
+- **[silverbulletmd/silverbullet#2350](https://github.com/silverbulletmd/silverbullet/pull/2350)** (10 Dec 2026)
+  Git sync could get stuck on "resolve all 0 files" because of a leftover `REBASE_HEAD` file. Detection now follows Git's own state directories.
+
+### Languages
+
+- **[rhaiscript/rhai#1304](https://github.com/rhaiscript/rhai/pull/1304)** (29 Dec 2026)
+  Function calls relied on an `unsafe` argument backup. It is gone, and `func_call.rs` now has no `unsafe` code.
+
+[All my merged pull requests](https://github.com/search?q=author%3AKemalG-u+is%3Apr+is%3Amerged+-user%3AKemalG-u&type=pullrequests)
 
 <!-- profil:urun:basla -->
 **New:** [oss-ai-policy-check](https://github.com/KemalG-u/oss-ai-policy-check), finds a GitHub repository's AI contribution policy, with every line linked at a pinned commit. Early release (0.3.1), on [PyPI](https://pypi.org/project/oss-ai-policy-check/).
 <!-- profil:urun:bitir -->
-
-**New:** [look-before-you-code](https://github.com/KemalG-u/look-before-you-code), a skill and a pre-write hook
-that make Claude Code and Codex search for existing solutions before writing new code.
-
-**New:** [prove-it-review](https://github.com/KemalG-u/prove-it-review), a skill and a reviewer subagent
-that make coding agents prove a delivery with fresh evidence before calling it done.
-
-**New:** [subagent-tiers](https://github.com/KemalG-u/subagent-tiers), reusable Claude Code agent definitions
-with a guide for matching work to evidence, risk and review needs.
-
-**New:** [signed-agent-mailbox](https://github.com/KemalG-u/signed-agent-mailbox), a durable, optionally HMAC-signed message box
-that lets Claude Code and Codex sessions hand work to each other and wake each other up. Python standard library only.
 
 <!-- profil:birlesen:basla -->
 **Recently merged**
